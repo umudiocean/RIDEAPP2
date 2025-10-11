@@ -618,7 +618,7 @@ function RoadmapSection() {
             Our <span className="gradient-text">Roadmap</span>
           </h2>
           <p className="text-xl text-text-secondary max-w-2xl mx-auto">
-            From MVP to global launch—here's how we're building the future of ride-sharing.
+            From MVP to global launch—here&apos;s how we&apos;re building the future of ride-sharing.
           </p>
         </motion.div>
 
@@ -849,8 +849,8 @@ function GetAppSection() {
           {submitted ? (
             <div className="text-center py-8">
               <CheckCircle2 className="w-16 h-16 text-primary mx-auto mb-4" />
-              <h4 className="text-xl font-bold mb-2">You're on the list!</h4>
-              <p className="text-text-secondary">We'll notify you when beta access opens.</p>
+              <h4 className="text-xl font-bold mb-2">You&apos;re on the list!</h4>
+              <p className="text-text-secondary">We&apos;ll notify you when beta access opens.</p>
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="space-y-4">
