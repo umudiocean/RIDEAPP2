@@ -5,7 +5,7 @@ import { motion, useScroll, useTransform } from 'framer-motion'
 import { 
   MapPin, Shield, DollarSign, Wallet, CheckCircle2, 
   Globe, Clock, Smartphone, ChevronDown, Menu, X,
-  Apple, Play, Chrome, ArrowRight, ExternalLink
+  Apple, Play, Chrome, ArrowRight, ExternalLink, Twitter, Send
 } from 'lucide-react'
 import { useAccount, useDisconnect, useSwitchChain } from 'wagmi'
 import { useWeb3Modal } from '@web3modal/wagmi/react'
@@ -897,7 +897,7 @@ function Footer() {
   return (
     <footer className="relative py-16 border-t border-white/10">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+        <div className="flex flex-col items-center gap-8">
           {/* Logo */}
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-full gradient-primary" />
@@ -905,6 +905,26 @@ function Footer() {
               <div className="text-xl font-bold">RIDE</div>
               <div className="text-sm text-text-secondary">Austin, Texas</div>
             </div>
+          </div>
+
+          {/* Social Media */}
+          <div className="flex items-center gap-4">
+            <a 
+              href="https://x.com/RideApp128700" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-white/10 hover:border-primary/50 transition-all group"
+            >
+              <Twitter className="w-5 h-5 text-text-secondary group-hover:text-primary transition-colors" />
+            </a>
+            <a 
+              href="https://t.me/crypto_ride" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-white/10 hover:border-primary/50 transition-all group"
+            >
+              <Send className="w-5 h-5 text-text-secondary group-hover:text-primary transition-colors" />
+            </a>
           </div>
 
           {/* Links */}
